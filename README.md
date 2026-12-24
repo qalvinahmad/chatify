@@ -23,6 +23,7 @@ Notifications are sent by the server, never by the app. The app holds no server 
 ## Features
 
 - **Accounts.** Sign up and log in with email and password. Errors are shown in plain words, for example a wrong password or an email that is already used. Your status shows as Online or Offline to the people you chat with.
+- **Delete account.** Remove your account from inside the app after entering your password. Your profile, one-on-one chats, group messages and photos are deleted with it.
 - **Find people.** Search for a user by email address. The app tells you when nobody has that address, or when it is your own.
 - **One-on-one chat.** Text and photo messages that update live. The chat list is sorted by the latest message and shows its time: the hour today, "Yesterday", the weekday, or the date.
 - **Group chat.**
