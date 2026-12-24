@@ -63,7 +63,7 @@ These were taken from the app running against local Firebase emulators with demo
 | Sign-in | Firebase Authentication (email and password) |
 | Data | Cloud Firestore, real-time listeners |
 | Files | Firebase Storage for chat photos |
-| Notifications | Firebase Cloud Messaging, sent by Cloud Functions (Node.js 20) when a message is created |
+| Notifications | Firebase Cloud Messaging, sent by Cloud Functions (Node.js 24) when a message is created |
 | Platforms | Android, iOS |
 | Quality | Static analysis clean; widget tests; automated tests for the database access rules; local development on the Firebase emulators |
 
