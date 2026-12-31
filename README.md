@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="96" alt="Chatify icon" /></p>
+
 <h1 align="center">Chatify</h1>
 <p align="center"><b>Real-time one-on-one and group chat on Firebase.</b><br>
 A Flutter app for Android and iOS.</p>
@@ -78,6 +80,11 @@ These were taken from the app running against local Firebase emulators with demo
   - A group, and its messages, can be read only by its members.
 - **Storage rules.** Chat photos can be uploaded and viewed only by members of that chat or group, and only images up to 10 MB are accepted.
 - **Tests.** The rules are checked by automated tests that try both allowed and denied access against the emulators.
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source code
 
