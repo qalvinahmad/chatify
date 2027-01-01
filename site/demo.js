@@ -42,3 +42,16 @@ for (const chat of chats) {
 
 // One message arrives after the page opens, unless the visitor is already typing.
 setTimeout(() => { if (!touched) send('laras', "Great, can't wait to see them"); }, 1200);
+
+// The video plays by itself, so it can always be stopped.
+const video = document.querySelector('.film video');
+const toggle = document.getElementById('toggle');
+const label = () => { toggle.textContent = video.paused ? 'Play video' : 'Pause video'; };
+video.addEventListener('play', label);
+video.addEventListener('pause', label);
+toggle.addEventListener('click', () => { video.paused ? video.play() : video.pause(); });
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  video.removeAttribute('autoplay');
+  video.pause();
+}
+label();
