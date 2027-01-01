@@ -24,6 +24,7 @@ Chatify is a real-time messaging app built with Flutter and Firebase for Android
 - Photo messages up to 10 MB in chats and groups
 - Push notifications sent by Cloud Functions, with stale device tokens cleaned up
 - Firestore and Storage security rules covered by automated tests
+- Coming in the next release: game portfolios, and messages to game developers labelled by topic
 - Coming in the next release: delete your account and data from inside the app
 
 ## Platforms and technology

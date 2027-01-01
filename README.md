@@ -34,6 +34,7 @@ Notifications are sent by the server, never by the app. The app holds no server 
   - Each message shows who sent it.
   - When a group is created, a small note in the conversation says who created it.
 - **Group info.** See the members, add more, or leave the group. When the admin leaves, another member becomes admin.
+- **Games (coming in the next release).** Browse released games and developers' portfolios, then message the developer with feedback, a feature request, a bug report, a question or an offer to work together. Anyone can create a portfolio and add their own games.
 - **Photos.** Send images up to 10 MB in one-on-one and group chats.
 - **Push notifications.** A new message in a chat or a group sends a notification to the other members' devices. Device tokens that no longer work are removed automatically.
 
@@ -58,6 +59,12 @@ These were taken from the app running against local Firebase emulators with demo
 | ![](assets/screenshots/chat.png) | ![](assets/screenshots/chat-sent.png) | ![](assets/screenshots/groups.png) |
 | **Group chat** | **Group message sent** | **Group info** |
 | ![](assets/screenshots/group.png) | ![](assets/screenshots/group-sent.png) | ![](assets/screenshots/group-info.png) |
+
+The Games tab, coming in the next release:
+
+| Released games | Portfolio | Topics | Chat with the developer |
+|---|---|---|---|
+| ![](assets/screenshots/games.png) | ![](assets/screenshots/portfolio.png) | ![](assets/screenshots/game-topics.png) | ![](assets/screenshots/game-chat.png) |
 
 ## Tech stack
 
