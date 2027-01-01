@@ -40,6 +40,20 @@
       </div>
     </div>
 
+  </section>
+
+  <div class="film">
+    <video autoplay muted loop playsinline preload="metadata" aria-label="A player reports a bug. The message crosses to the developer, who replies that it is fixed.">
+      <source src="hero-tall.mp4" type="video/mp4" media="(max-width: 700px)">
+      <source src="hero-tall.webm" type="video/webm" media="(max-width: 700px)">
+      <source src="hero-wide.mp4" type="video/mp4">
+      <source src="hero-wide.webm" type="video/webm">
+    </video>
+    <button type="button" id="toggle">Pause video</button>
+  </div>
+
+  <section class="try wrap">
+    <h2>Try it</h2>
     <div class="pair" id="demo">
       <section class="chat" data-me="laras" aria-label="Laras's screen">
         <div class="bar"><span class="avatar" aria-hidden="true">N</span><p><b>Nadia Putri</b><span>Online</span></p></div>
@@ -58,8 +72,13 @@
 
   <section class="games" id="games">
     <div class="wrap">
-      <h2>Talk to the people who make your games</h2>
-      <p class="soon">Coming in the next release</p>
+      <div class="head">
+        <div>
+          <h2>Talk to the people who make your games</h2>
+          <p class="soon">Coming in the next release</p>
+        </div>
+        <img src="img/people/gamer.svg" width="850" height="1200" alt="">
+      </div>
       <ol>
         <li><img src="img/portfolio.webp" width="624" height="1350" loading="lazy" alt="A developer's portfolio with three games and a Message button."><h3>See their games</h3></li>
         <li><img src="img/topics.webp" width="624" height="1350" loading="lazy" alt="Topics to choose from: feedback, feature request, bug report, question and work together."><h3>Pick a topic</h3></li>
@@ -83,12 +102,20 @@
 
   <section class="end wrap">
     <h2>Say hello</h2>
-    <p class="actions"><a class="button" href="https://chatify-app-alvin.web.app/">Open the web app</a><a href="https://drive.google.com/file/d/1SeMAitR6_zh58IMIDQruhf1XLj6w5QLz/view">Watch the video</a></p>
+    <p class="actions"><a class="button" href="https://chatify-app-alvin.web.app/">Open the web app</a><a href="https://drive.google.com/file/d/1SeMAitR6_zh58IMIDQruhf1XLj6w5QLz/view">Watch the app video</a></p>
+    <div class="people">
+      <img src="img/people/g1.svg" width="850" height="1200" loading="lazy" alt="">
+      <img src="img/people/g2.svg" width="850" height="1200" loading="lazy" alt="">
+      <img src="img/people/hello.svg" width="930" height="1200" loading="lazy" alt="">
+      <img src="img/people/g3.svg" width="850" height="1200" loading="lazy" alt="">
+      <img src="img/people/g4.svg" width="850" height="1200" loading="lazy" alt="">
+      <img src="img/people/g5.svg" width="850" height="1290" loading="lazy" alt="">
+    </div>
   </section>
 </main>
 
 <footer class="wrap">
-  <p>Made by <a href="https://github.com/qalvinahmad">Alvin Ahmad</a></p>
+  <p>Made by <a href="https://github.com/qalvinahmad">Alvin Ahmad</a>. Drawings: <a href="https://openpeeps.com">Open Peeps</a></p>
   <p><a href="https://github.com/qalvinahmad/chatify/blob/main/docs/README.md">Documentation</a> <a href="https://github.com/qalvinahmad/chatify/blob/main/CHANGELOG.md">Changelog</a></p>
 </footer>
 <script src="demo.js"></script>
