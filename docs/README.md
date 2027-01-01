@@ -11,6 +11,7 @@ Chatify is a real-time messaging app built with Flutter and Firebase for Android
 
 ## Try it
 
+- Visit the [website](https://qalvinahmad.github.io/chatify/) and try the two-sided chat demo.
 - Open the [live demo](https://chatify-app-alvin.web.app/) in a browser.
 - Watch the [promo video](https://drive.google.com/file/d/1SeMAitR6_zh58IMIDQruhf1XLj6w5QLz/view).
 - See the screenshots in the [README](../README.md).

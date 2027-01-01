@@ -5,6 +5,7 @@
 A Flutter app for Android and iOS.</p>
 
 <p align="center">
+  <a href="https://qalvinahmad.github.io/chatify/"><b>Website</b></a> ·
   <a href="#features">Features</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#tech-stack">Tech stack</a> ·
