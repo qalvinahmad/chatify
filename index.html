@@ -24,7 +24,7 @@
 <header class="top wrap">
   <a class="brand" href="./"><img src="icon.svg" alt="" width="40" height="40">Chatify</a>
   <nav aria-label="Main">
-    <a href="#groups">Groups</a>
+    <a href="#games">Games</a>
     <a href="#privacy">Privacy</a>
     <a href="https://github.com/qalvinahmad/chatify">GitHub</a>
   </nav>
@@ -35,7 +35,7 @@
     <div class="intro">
       <h1><span>Type on one side. </span><span>It lands on the other.</span></h1>
       <div class="lead">
-        <p>Chatify is a chat app for Android, iOS and the web. Talk one-on-one or in groups, and every message shows up as soon as it is sent.</p>
+        <p>Chat one-on-one or in groups, on Android, iOS and the web.</p>
         <a class="button" href="https://chatify-app-alvin.web.app/">Open the web app</a>
       </div>
     </div>
@@ -52,57 +52,43 @@
         <form><input type="text" maxlength="200" autocomplete="off" placeholder="Write as Nadia" aria-label="Write as Nadia"><button aria-label="Send as Nadia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5 21.5 12 3 3.5v6.6L15 12 3 13.9z"/></svg></button></form>
       </section>
     </div>
-    <p class="note">This is a demo that runs only on this page. Nothing you type here is sent or saved.</p>
+    <p class="note">Just a demo. Nothing you type is sent.</p>
     <p class="sr" role="status" id="status"></p>
   </section>
 
-  <section class="groups wrap" id="groups">
-    <div class="shots">
-      <img src="img/group.webp" width="624" height="1350" loading="lazy" alt="A group chat called Weekend Hiking. Each message from someone else has their name above it.">
-      <img src="img/group-info.webp" width="624" height="1350" loading="lazy" alt="Group info for Weekend Hiking, with four members, an Add Members option and a Leave Group option.">
-    </div>
-    <div class="copy">
-      <h2>Groups keep going when the admin leaves</h2>
-      <p>Name a group, add people, and start talking. Everyone's messages carry their name, so a busy chat stays easy to follow.</p>
-      <p>Whoever creates the group is its admin. If they leave, another member becomes admin and the chat carries on.</p>
+  <section class="games" id="games">
+    <div class="wrap">
+      <h2>Talk to the people who make your games</h2>
+      <p class="soon">Coming in the next release</p>
+      <ol>
+        <li><img src="img/portfolio.webp" width="624" height="1350" loading="lazy" alt="A developer's portfolio with three games and a Message button."><h3>See their games</h3></li>
+        <li><img src="img/topics.webp" width="624" height="1350" loading="lazy" alt="Topics to choose from: feedback, feature request, bug report, question and work together."><h3>Pick a topic</h3></li>
+        <li><img src="img/game-chat.webp" width="624" height="1350" loading="lazy" alt="A chat where a player reports a bug and the developer replies that a fix goes out tonight."><h3>Chat directly</h3></li>
+      </ol>
     </div>
   </section>
 
-  <section class="find">
-    <div class="wrap">
-      <div class="copy">
-        <h2>If you know their email, you can message them</h2>
-        <p>Type the full address in search and start a chat. Chatify also tells you when nobody uses that address.</p>
-        <p>Photos up to 10 MB go through in one-on-one and group chats. On your phone, a notification tells you when something new arrives.</p>
-      </div>
-      <div class="crop"><img src="img/search.webp" width="624" height="1350" loading="lazy" alt="Searching for dimas@chatify.test finds Dimas Arya, above the list of recent chats."></div>
-    </div>
+  <section class="duo wrap">
+    <div><h2>Make a group</h2><div class="crop"><img src="img/group.webp" width="624" height="1350" loading="lazy" alt="A group chat called Weekend Hiking, with each sender's name above their message."></div></div>
+    <div><h2>Find friends by email</h2><div class="crop"><img src="img/search.webp" width="624" height="1350" loading="lazy" alt="Searching for an email address shows the person it belongs to."></div></div>
   </section>
 
   <section class="privacy wrap" id="privacy">
     <h2>Who can see what</h2>
-    <p>These limits are enforced by the server, not just hidden in the app, and automated tests check them.</p>
-    <table>
-      <thead><tr><th scope="col">In Chatify</th><th scope="col">Who can see it</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">One-on-one messages</th><td>The two people in the chat</td></tr>
-        <tr><th scope="row">Group messages</th><td>Members of that group</td></tr>
-        <tr><th scope="row">Photos</th><td>People in the chat where they were sent</td></tr>
-        <tr><th scope="row">Your profile</th><td>Anyone signed in to Chatify. Only you can change it.</td></tr>
-        <tr><th scope="row">Your device's notification address</th><td>Only you</td></tr>
-      </tbody>
-    </table>
+    <dl>
+      <div><dt>Your messages and photos</dt><dd>Only people in the chat</dd></div>
+      <div><dt>Your profile</dt><dd>Anyone signed in</dd></div>
+    </dl>
   </section>
 
   <section class="end wrap">
-    <h2>Say hello to someone</h2>
-    <p>Create an account with your email and a password, then search for a friend.</p>
+    <h2>Say hello</h2>
     <p class="actions"><a class="button" href="https://chatify-app-alvin.web.app/">Open the web app</a><a href="https://drive.google.com/file/d/1SeMAitR6_zh58IMIDQruhf1XLj6w5QLz/view">Watch the video</a></p>
   </section>
 </main>
 
 <footer class="wrap">
-  <p>Made by <a href="https://github.com/qalvinahmad">Alvin Ahmad</a> with Flutter and Firebase.</p>
+  <p>Made by <a href="https://github.com/qalvinahmad">Alvin Ahmad</a></p>
   <p><a href="https://github.com/qalvinahmad/chatify/blob/main/docs/README.md">Documentation</a> <a href="https://github.com/qalvinahmad/chatify/blob/main/CHANGELOG.md">Changelog</a></p>
 </footer>
 <script src="demo.js"></script>
